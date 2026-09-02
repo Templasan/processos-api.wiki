@@ -1,8 +1,16 @@
 # Do PR ao teste
 
-> Pagina em construcao.
+O elo que prova que a mudança foi validada, não só revisada visualmente.
 
-<!-- TODO: escrever. Trilha: Inicio > Rastreabilidade de requisitos > Cadeia de rastreabilidade -->
+## O que garante esse elo
+
+- O [[Pipeline CI/CD|Dev-Pipeline-CI-CD]] roda a [[Estratégia de testes automatizados|Dev-Estrategia-de-testes-automatizados]] em cada PR, e o resultado fica anexado a ele
+- Idealmente, o teste novo/alterado no PR mapeia diretamente para um [[Critérios de aceite|Agil-Criterios-de-aceite]] da história de origem
+- O histórico de execução do pipeline permanece acessível, não só o resultado do momento
+
+## Por que importa
+
+Sem esse elo, "passou no CI" fica sendo uma afirmação não verificável depois do fato — em uma [[Investigação de incidente|Rastreabilidade-Investigacao-de-incidente]], é importante conseguir confirmar que tipo de teste realmente cobriu (ou não) o comportamento que falhou.
 
 ---
 

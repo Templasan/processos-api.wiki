@@ -1,8 +1,12 @@
 # Identificadores e nomenclatura
 
-> Pagina em construcao.
+Os IDs são o que efetivamente amarra os elos da [[Cadeia de rastreabilidade|Rastreabilidade-Cadeia-de-rastreabilidade]] entre si. Sem um padrão consistente, buscar "tudo relacionado a X" vira busca de texto livre, sujeita a erro.
 
-<!-- TODO: escrever. Trilha: Inicio > Rastreabilidade de requisitos -->
+## Nesta seção
+
+- [[Padrão de ID de requisito|Rastreabilidade-Padrao-de-ID-de-requisito]]
+- [[Padrão de ID de história|Rastreabilidade-Padrao-de-ID-de-historia]]
+- [[Vínculo com o item no board|Rastreabilidade-Vinculo-com-o-item-no-board]]
 
 ---
 

@@ -1,8 +1,12 @@
 # Verificação e auditoria
 
-> Pagina em construcao.
+Rastreabilidade que não é verificada periodicamente tende a degradar sem ninguém perceber — elos quebram silenciosamente até que alguém precise deles numa emergência e descubra que não estão lá.
 
-<!-- TODO: escrever. Trilha: Inicio > Rastreabilidade de requisitos -->
+## Nesta seção
+
+- [[Checklist de rastreabilidade na DoD|Rastreabilidade-Checklist-de-rastreabilidade-na-DoD]]
+- [[Requisito órfão e código órfão|Rastreabilidade-Requisito-orfao-e-codigo-orfao]]
+- [[Revisão periódica da matriz|Rastreabilidade-Revisao-periodica-da-matriz]]
 
 ---
 
